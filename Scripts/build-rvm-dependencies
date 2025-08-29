@@ -1,0 +1,77 @@
+#!/bin/bash
+set -e
+
+echo 'Checking if RVM has been installed...'
+
+if ! [ -x "$(command -v rvm)" ]; then
+  echo 'RVM is not installed yet. Installing RVM...' >&2
+  curl -sSL https://get.rvm.io | bash -s stable --ruby
+else
+  echo 'RVM already installed, proceeding to next step...'
+fi
+
+# Load RVM into a shell session *as a function*
+# Source: https://rvm.io/workflow/scripting
+if [[ -s "$HOME/.rvm/scripts/rvm" ]] ; then
+
+  # First try to load from a user install
+  echo "Using local RVM installation."
+  source "$HOME/.rvm/scripts/rvm"
+
+elif [[ -s "/usr/local/rvm/scripts/rvm" ]] ; then
+
+  # Then try to load from a root install
+  echo "Using root RVM installation."
+  source "/usr/local/rvm/scripts/rvm"
+
+else
+  echo "Failed to find proper RVM installation. Exiting..."
+  exit 1
+fi
+
+if rvm list | grep -q 2.5.1; then
+	echo 'Ruby 2.5.1 found! Using it for further process...'  
+	rvm use 2.5.1
+else
+	echo 'Ruby 2.5.1 not found! Installing...'
+	brew install openssl
+  rvm install 2.5.1 --with-openssl-dir=`brew --prefix openssl`
+	rvm use 2.5.1
+fi
+
+echo 'Checking if gemset for setupproject is available...'
+
+if rvm gemset list | grep -q setupproject; then
+	echo 'setupproject gemset exists! Using the gemset...'
+	rvm gemset use setupproject	
+else
+	echo 'setupproject gemset not exist yet, creating new gemset...'
+	rvm gemset create setupproject
+	rvm gemset use setupproject
+fi
+
+echo 'setupproject gemset is set.'
+
+echo 'Checking if Bundler is available...'
+
+if  gem list -i "^bundler$"; then
+  echo 'Bundler exists!'
+else
+  echo 'Bundler not exist yet, installing Bundler...'
+  gem install bundler
+fi
+
+echo 'Checking if Nokogiri is avaialble...'
+
+if gem list -i "^nokogiri$"; then
+  echo 'Nokogiri exists!'
+else
+  echo 'Nokogiri not exist yet, installing Nokogiri...'
+  gem install nokogiri -v '1.8.4' --source 'https://rubygems.org/'
+fi
+
+echo 'Installing Gemset dependencies...'
+
+bundle install
+
+echo 'Gemset dependencies installed.'

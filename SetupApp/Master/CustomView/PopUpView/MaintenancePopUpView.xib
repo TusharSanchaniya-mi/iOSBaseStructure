@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21678"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="MaintenancePopUpView" customModule="SetupApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BOa-Oo-pkW">
+                    <rect key="frame" x="71.666666666666686" y="301" width="250" height="250"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_maintenence" translatesAutoresizingMaskIntoConstraints="NO" id="MQ8-cy-I42">
+                            <rect key="frame" x="74.999999999999986" y="10" width="100.00000000000001" height="100"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="100" id="Raj-lY-0po"/>
+                                <constraint firstAttribute="width" secondItem="MQ8-cy-I42" secondAttribute="height" multiplier="1:1" id="T7o-vv-g08"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" verticalCompressionResistancePriority="752" text="Sorry for the inconvenience. Link4prof is currently down due to some maintenance process going on server. We will be back soon" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="adn-aa-Jxt">
+                            <rect key="frame" x="20" y="130" width="210" height="62.333333333333343"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                            <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" tag="4" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vbF-hf-k6a">
+                            <rect key="frame" x="62.666666666666679" y="212.33333333333337" width="124.33333333333331" height="27.666666666666657"/>
+                            <color key="backgroundColor" red="0.98431372549999996" green="0.2156862745" blue="0.25882352939999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                            <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <state key="normal" title="OK">
+                                <color key="titleShadowColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <connections>
+                                <action selector="btnOkClicked:" destination="iN0-l3-epB" eventType="touchUpInside" id="nld-hg-23k"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="adn-aa-Jxt" secondAttribute="trailing" constant="20" id="4fs-ke-nlv"/>
+                        <constraint firstAttribute="height" constant="250" id="Bm2-vq-PmX"/>
+                        <constraint firstItem="MQ8-cy-I42" firstAttribute="top" secondItem="BOa-Oo-pkW" secondAttribute="top" constant="10" id="P7F-UR-Xkw"/>
+                        <constraint firstItem="vbF-hf-k6a" firstAttribute="centerX" secondItem="BOa-Oo-pkW" secondAttribute="centerX" id="Suv-iV-svw"/>
+                        <constraint firstItem="adn-aa-Jxt" firstAttribute="top" secondItem="MQ8-cy-I42" secondAttribute="bottom" constant="20" id="VmV-jf-1q0"/>
+                        <constraint firstItem="vbF-hf-k6a" firstAttribute="top" secondItem="adn-aa-Jxt" secondAttribute="bottom" constant="20" id="X4I-sz-Hue"/>
+                        <constraint firstAttribute="width" secondItem="BOa-Oo-pkW" secondAttribute="height" multiplier="1:1" id="cJI-Qi-CIT"/>
+                        <constraint firstItem="vbF-hf-k6a" firstAttribute="width" secondItem="vbF-hf-k6a" secondAttribute="height" multiplier="9:2" id="sYL-vQ-yRv"/>
+                        <constraint firstItem="MQ8-cy-I42" firstAttribute="centerX" secondItem="BOa-Oo-pkW" secondAttribute="centerX" id="xIX-ch-xzM"/>
+                        <constraint firstItem="adn-aa-Jxt" firstAttribute="leading" secondItem="BOa-Oo-pkW" secondAttribute="leading" constant="20" id="ymt-lK-bEh"/>
+                        <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="vbF-hf-k6a" secondAttribute="bottom" constant="10" id="zF6-G3-T6x"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="BOa-Oo-pkW" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="RGc-bH-dY1"/>
+                <constraint firstItem="BOa-Oo-pkW" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="oGr-kP-VCY"/>
+            </constraints>
+            <connections>
+                <outlet property="btnOk" destination="vbF-hf-k6a" id="bfc-yY-sPS"/>
+                <outlet property="lblMaintenanceDescription" destination="adn-aa-Jxt" id="XMw-Ew-ecN"/>
+            </connections>
+            <point key="canvasLocation" x="120" y="-11"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="ic_maintenence" width="193" height="129"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

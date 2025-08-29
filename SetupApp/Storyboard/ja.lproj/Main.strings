@@ -1,0 +1,21 @@
+
+/* Class = "UILabel"; text = "Scan the vendor’s QR code to take away a Caulibox"; ObjectID = "79Q-lW-Sw9"; */
+"79Q-lW-Sw9.text" = "Scan the vendor’s QR code to take away a Caulibox";
+
+/* Class = "UIButton"; normalTitle = "Refresh"; ObjectID = "Amn-9l-OwB"; */
+"Amn-9l-OwB.normalTitle" = "Refresh";
+
+/* Class = "UIButton"; normalTitle = "API Example"; ObjectID = "bkP-ZK-97v"; */
+"bkP-ZK-97v.normalTitle" = "API Example";
+
+/* Class = "UIButton"; normalTitle = "Facebook Login"; ObjectID = "d0h-pC-CIM"; */
+"d0h-pC-CIM.normalTitle" = "Facebook Login";
+
+/* Class = "UIButton"; normalTitle = "Social Login"; ObjectID = "gPi-uO-Kfi"; */
+"gPi-uO-Kfi.normalTitle" = "Social Login";
+
+/* Class = "UIButton"; normalTitle = "Alert"; ObjectID = "qAX-a6-39l"; */
+"qAX-a6-39l.normalTitle" = "Alert";
+
+/* Class = "UIButton"; normalTitle = "Google Login"; ObjectID = "sw2-YM-bzh"; */
+"sw2-YM-bzh.normalTitle" = "Google Login";

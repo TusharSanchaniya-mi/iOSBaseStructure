@@ -1,0 +1,2 @@
+cd SetupApp
+bundle exec csv2strings --filename Content.csv --langs English:en Indonesian:id Japanese:ja
